@@ -30,7 +30,7 @@ In naive baseline models, artificial scores ($R^2 > 0.85$) were observed. A fore
 | Feature | Audit Finding | Methodological Issue | Resolution |
 | :--- | :--- | :--- | :--- |
 | `Units_Sold` | Realized customer sales occurring *during* day $t$ ($r = 0.833$ with target). | Lookahead bias; same-day sales cannot be known prior to store opening. | **Removed from same-day features.** Transformed into strictly lagged features (`Units_Sold_lag_1`, `Units_Sold_lag_7`, etc.). |
-| `Revenue` | $\text{Revenue}_t \equiv \text{Units\_Sold}_t \times \text{Price}_t$ (exact mathematical identity, $\Delta = 0$). | Direct target leak; reveals realized sales volume. | **Removed completely** from predictive feature set. |
+| `Revenue` | $\text{Revenue}t \equiv \text{Units\Sold}t \times \text{Price}t$ (exact mathematical identity, $\Delta = 0$). | Direct target leak; reveals realized sales volume. | **Removed completely** from predictive feature set. |
 | `Units_Ordered` | Same-day restocking orders placed during day $t$. | End-of-day operational reaction to inventory drawdowns. | **Removed from same-day predictors.** |
 | `train_test_split` | Random cross-sectional shuffling across dates. | Temporal leakage; trained on future records to predict the past. | **Replaced with strict chronological split** (80% Train, 20% Holdout Test) and expanding-window `TimeSeriesSplit`. |
 
