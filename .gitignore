@@ -17,5 +17,6 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Large raw datasets or temp files if needed (optional)
-# *.csv
+# Large dataset files
+*.csv
+data/
