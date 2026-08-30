@@ -1,7 +1,6 @@
 # Retail Store Inventory Management & Time-Series Demand Forecasting
 
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Framework](https://img.shields.io/badge/framework-Scikit--Learn%20%7C%20XGBoost%20%7C%20SHAP-orange.svg)](https://scikit-learn.org/)
 
 A production-grade, audited Data Analytics and Machine Learning portfolio project for multi-store, multi-SKU retail demand forecasting and inventory optimization.
