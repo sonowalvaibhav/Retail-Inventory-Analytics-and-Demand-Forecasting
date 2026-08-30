@@ -188,8 +188,3 @@ jupyter notebook "Retail Inventory and Demand Forecasting.ipynb"
 1. **Dynamic Safety Stock Calibration**: Replace static buffer levels with dynamic safety buffers scaled to `Demand_rolling_std_7`. This reduces excess holding costs during stable demand periods and prevents stockouts during volatile swings.
 2. **Promotional Lead-Time Staging**: Coordinate replenishment orders at least 3 business days prior to scheduled marketing campaigns (`Promo_Discount_Interaction`) to ensure complete order fulfillment.
 3. **Automated Weekly Retraining**: Deploy the modular XGBoost pipeline in a containerized batch job to retrain on an expanding 60-day historical window, ensuring continuous adaptation to market shifts.
-
----
-
-## 📄 License
-This project is licensed under the MIT License.
