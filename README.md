@@ -265,7 +265,7 @@ RetailStoreInventory-master/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/RetailStoreInventory.git
+git clone https://github.com/sonowalvaibhav/Retail-Inventory-Analytics-and-Demand-Forecasting.git
 
 # Navigate to the project directory
 cd RetailStoreInventory-master
